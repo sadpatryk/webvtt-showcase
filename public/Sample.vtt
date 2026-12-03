@@ -1,0 +1,256 @@
+WEBVTT (Conformance File for Testing HLS Subtitle Playback Functionality)
+
+X-TIMESTAMP-MAP=MPEGTS:133200,LOCAL:00:00:00.000
+
+NOTE
+This is a multi-line block. It must not be displayed
+and must not affect cue timing or rendering.
+
+STYLE
+::cue {
+  color: white;
+  background: rgba(0, 0, 0, 0.85);
+  font-family: sans-serif;
+}
+
+STYLE
+::cue(c.yellowtext) {
+  color: rgba(198, 216, 31, 0.85);
+}
+
+STYLE
+::cue(c.highlightedtext) {
+  color: black;
+  background: yellow;
+}
+
+STYLE
+::cue(c.bigtext) {
+  font-size: 200%;
+}
+
+STYLE
+::cue(c.boldtext) {
+  font-weight: bold;
+}
+
+STYLE
+::cue(#STYLE\ Applied\ to\ Cue\ by\ Cue\ Name) {
+  color: green;
+}
+
+STYLE
+::cue(v[voice="Alex"]) {
+  color: purple;
+}
+
+STYLE
+::cue(v[voice="Sam"]) {
+  color: #00e5ff;
+}
+
+STYLE
+::cue(:lang(en-GB)),
+::cue(lang[lang="en-GB"]) {
+  color: #70a7ff;
+}
+
+STYLE
+::cue(:lang(fr)),
+::cue(lang[lang="fr"]) {
+  color: #ff7676;
+}
+
+REGION
+id:fred
+width:40%
+lines:3
+regionanchor:0%,100%
+viewportanchor:10%,90%
+scroll:up
+
+REGION
+id:daphne
+width:40%
+lines:3
+regionanchor:100%,100%
+viewportanchor:90%,90%
+scroll:down
+
+Intro
+00:00:00.000 --> 00:00:03.000
+Cue starts at 00:00:00.000 and displays immediately, lasting 3 seconds.
+
+Vertical Asian Text (Right-to-Left)
+00:00:03.000 --> 00:00:06.000 vertical:rl line:0
+한국어는 세로로 표시되며 왼쪽에서 오른쪽으로 읽습니다.
+
+Vertical Asian Text (Right-to-Left) Explanation
+00:00:03.000 --> 00:00:06.000
+Korean can be displayed vertically and is read right-to-left (vertical:rl).
+The cue is positioned on the right of the frame (line:0).
+
+Vertical Asian Text (Left-to-Right)
+00:00:06.000 --> 00:00:09.000 vertical:lr line:0
+ᠮᠣᠩᠭ᠋ᠣᠯ ᠦᠰᠦᠭ ᠢ ᠡᠭᠴᠡ ᠪᠢᠴᠢᠵᠦ᠂ᠵᠡᠭᠦᠨ ᠡᠴᠡ ᠪᠠᠷᠠᠭᠤᠨᠰᠢ ᠤᠩᠰᠢᠳᠠᠭ᠃
+
+Vertical Asian Text (Left-to-Right) Explanation
+00:00:06.000 --> 00:00:09.000
+Traditional Mongolian is displayed vertically and is read left-to-right (vertical:lr).
+The cue is positioned on the left of the frame (line:0).
+
+Vertical Latin Text (Right-to-Left) on the Right
+00:00:09.000 --> 00:00:12.000 vertical:rl line:-1
+Vertical latin right-to-left text (vertical:rl).
+The cue is positioned on the right of the frame (line:-1).
+
+Vertical Latin Text (Right-to-Left) on the Left
+00:00:09.000 --> 00:00:12.000 vertical:rl line:0
+Vertical latin right-to-left text (vertical:rl).
+The cue is positioned on the left of the frame (line:0).
+
+Vertical Latin Text (Left-to-Right) on the Left
+00:00:12.000 --> 00:00:15.000 vertical:lr line:0
+Vertical latin left-to-right text (vertical:lr).
+The cue is positioned on the left of the frame (line:0).
+
+Vertical Latin Text (Left-to-Right) on the Right
+00:00:12.000 --> 00:00:15.000 vertical:lr line:-1
+Vertical latin left-to-right text (vertical:lr).
+The cue is positioned on the right of the frame (line:-1).
+
+Top of Frame (in Integer)
+00:00:15.000 --> 00:00:18.000 line:0
+The cue is positioned at the top of the frame (line:0).
+
+Bottom of Frame (in Integer)
+00:00:15.000 --> 00:00:18.000 line:-1
+The cue is positioned at the bottom of the frame (line:-1).
+
+Top of Frame (in Percentage)
+00:00:18.000 --> 00:00:21.000 line:0%
+The cue is positioned at the top of the frame (line:0%).
+
+Middle of Frame (in Percentage)
+00:00:18.000 --> 00:00:21.000 line:50%
+The cue is positioned in the middle of the frame (line:50%).
+
+Bottom of Frame (in Percentage)
+00:00:18.000 --> 00:00:21.000 line:100%
+The cue is positioned at the bottom of the frame (line:100%).
+
+Left-Aligned Text
+00:00:21.000 --> 00:00:24.000 line:0% size:100% align:start 
+The cue occupies the full width of the frame (size:100%), is positioned in its middle (line:0%), and its text is left aligned (align:start).
+
+Centered Text
+00:00:21.000 --> 00:00:24.000 line:50% size:100% align:center 
+The cue occupies the full width of the frame (size:100%), is positioned in its middle (line:50%), and its text is centered (align:center).
+
+Right-Aligned Text
+00:00:21.000 --> 00:00:24.000 line:100% size:100% align:end 
+The cue occupies the full width of the frame (size:100%), is positioned in its middle (line:100%), and its text is right aligned (align:end).
+
+Horizontal Positioning (Left)
+00:00:24.000 --> 00:00:27.000 line:0% size:50% align:start position:0%
+The cue occupies half the width of the frame (size:50%), its text is left-aligned, it is in the vertical center (line:50%) and at the horizontal left (position:0%).
+
+Horizontal Positioning (Center-Left)
+00:00:24.000 --> 00:00:27.000 line:50% size:50% align:cente position:30%
+The cue occupies half the width of the frame (size:50%), its text is center-aligned, it is in the vertical center (line:50%) and at the horizontal center-left (position:30%).
+
+Horizontal Positioning (Center-Right)
+00:00:24.000 --> 00:00:27.000 line:100% size:50% align:end position:70%
+The cue occupies half the width of the frame (size:50%), its text is right-aligned, it is in the vertical center (line:50%) and at the horizontal center-right (position:70%).
+
+Unknown Setting
+00:00:27.000 --> 00:00:30.000 foo:bar
+Unknown setting 'foo:bar' is ignored.
+
+Voice Tag 1
+00:00:30.000 --> 00:00:33.000
+Alex's voice tag stylises the text without displaying the speaker's name:
+<v Alex> This person's speech should be purple.</v>
+
+Voice Tag 2
+00:00:33.000 --> 00:00:36.000
+Sam's voice tag stylises the text without displaying the speaker's name:
+<v Sam> This person's speech should be cyan.</v>
+
+Text Styling with Cue Classes
+00:00:36.000 --> 00:00:39.000
+Class tag tags stylise text:
+<c.red>This native tag makes the text red.</c>
+<c.yellowtext>This custom tag should make the text yellow.</c>
+<c.highlightedtext>This custom tag should make the text have a yellow background.</c>
+<c.bigtext>This custom tag should make the text be larger than others.</c>
+<c.boldtext>This custom tag should make the text bold.</c>
+
+STYLE Applied to Cue by Cue Name
+00:00:39.000 --> 00:00:42.000
+A custom STYLE targets this top-aligned cue by name ('STYLE Applied to Cue by Cue Name') and should make its text green.
+
+Basic Text Formatting
+00:00:42.000 --> 00:00:45.000
+<b>Bold</b>, <i>italic</i>, and <u>underlined</u> text.
+
+Language Tags
+00:00:45.000 --> 00:00:48.000
+Language tags stylise different languages in different ways: 
+<lang en-GB>Text in British English is blue</lang> &amp;<lang fr> le texte en français est en rouge</lang>.
+
+Ruby Tags
+00:00:48.000 --> 00:00:51.000
+Ruby tags: <ruby>漢<rt>kan</rt></ruby><ruby>字<rt>ji</rt></ruby>
+
+Progressive Reveal
+00:00:51.000 --> 00:00:54.000
+<00:00:51.000>Inline timestamp tags <00:00:52.000>make text appear <00:00:53.000>over time.
+
+Multiline
+00:00:54.000 --> 00:00:57.000
+First line of a multi-line cue.
+Second line of the same cue.
+
+Special Characters
+00:00:57.000 --> 00:01:00.000
+Character references: Tom &amp; Jerry &lt; 3 &gt; 2, &nbsp;spaced&nbsp;words, &lrm;LRM &rlm;RLM.
+
+Arabic (Right-to-Left)
+00:01:00.000 --> 00:01:03.000
+مرحبا بالعالم
+
+Yiddish (Right-to-Left)
+00:01:03.000 --> 00:01:06.000
+אַ גוטן וועלט
+
+Long Text
+00:01:06.000 --> 00:01:09.000
+This intentionally long single line exceeds the normal caption width and must wrap without overflowing the viewport edges.
+
+Overlap A
+00:01:09.000 --> 00:01:15.000 line:0
+Overlapping cue A is displayed at the top.
+
+Overlap B
+00:01:12.000 --> 00:01:15.000 line:-1
+Overlapping cue B is displayed at the bottom.
+
+Region 1
+00:01:15.000 --> 00:01:18.000 region:fred
+Cue rendered inside the 'fred' region. To the left of the 'daphne' region.
+
+Region 2
+00:01:15.000 --> 00:01:18.000 region:daphne
+Cue rendered inside the 'daphne' region. To the right of the 'fred' region.
+
+Empty Cue
+00:01:18.000 --> 00:01:21.000
+
+Zero Duration
+00:01:21.000 --> 00:01:21.000
+Zero-duration cue. This must not be displayed.
+
+Exceeds Media Duration
+00:01:21.000 --> 00:01:45.000
+Cue ends after the media duration. Play this against media shorter than 90 seconds.
