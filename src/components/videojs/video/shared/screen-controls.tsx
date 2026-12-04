@@ -59,12 +59,22 @@ function FullscreenButton() {
   );
 }
 
-export function ScreenControls() {
+export function ScreenControls({
+  disablePictureInPicture = false,
+  disableRemotePlayback = false,
+}: {
+  disablePictureInPicture?: boolean;
+  disableRemotePlayback?: boolean;
+} = {}) {
   return (
     <>
-      <AirPlayButton popupClassName={'[--media-tooltip-side-offset:8px]!'} />
-      <CastButton />
-      <PiPButton />
+      {!disableRemotePlayback && (
+        <>
+          <AirPlayButton popupClassName={'[--media-tooltip-side-offset:8px]!'} />
+          <CastButton />
+        </>
+      )}
+      {!disablePictureInPicture && <PiPButton />}
       <FullscreenButton />
     </>
   );

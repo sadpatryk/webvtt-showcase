@@ -18,11 +18,21 @@ import { BufferingIndicator, Poster } from './shared/video-feedback';
 
 export interface VideoSkinProps extends Omit<ContainerPrimitive.Props, 'children'> {
   children?: ReactNode;
+  disablePictureInPicture?: boolean;
+  disableRemotePlayback?: boolean;
   renderPoster?: PosterPrimitive.ImageProps['render'];
   renderThumbnail?: SliderPrimitive.Thumbnail.ImageProps['render'];
 }
 
-export function VideoSkin({ children, className, renderPoster, renderThumbnail, ...props }: VideoSkinProps = {}) {
+export function VideoSkin({
+  children,
+  className,
+  disablePictureInPicture = false,
+  disableRemotePlayback = false,
+  renderPoster,
+  renderThumbnail,
+  ...props
+}: VideoSkinProps = {}) {
   return (
     <ContainerPrimitive
       className={cn(
@@ -45,9 +55,13 @@ export function VideoSkin({ children, className, renderPoster, renderThumbnail, 
       <BufferingIndicator />
       <ErrorDialog />
       <Title />
-      <VideoControls renderThumbnail={renderThumbnail} />
+      <VideoControls
+        disablePictureInPicture={disablePictureInPicture}
+        disableRemotePlayback={disableRemotePlayback}
+        renderThumbnail={renderThumbnail}
+      />
 
-      <VideoHotkeys />
+      <VideoHotkeys disablePictureInPicture={disablePictureInPicture} />
       <VideoGestures />
       <StatusAnnouncer />
       <Indicators>

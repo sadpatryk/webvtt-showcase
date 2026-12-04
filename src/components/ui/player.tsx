@@ -41,8 +41,17 @@ export default function Player() {
 
   return (
     <VideoPlayer>
-      <VideoSkin className="aspect-video h-fit w-full bg-card-foreground md:h-auto">
-        <Video src="/black-90s.mp4" playsInline>
+      <VideoSkin
+        disablePictureInPicture
+        disableRemotePlayback
+        className="bg-card-accent-foreground aspect-video h-fit w-full border border-accent md:h-auto md:w-fit"
+      >
+        <Video
+          src="/black-90s.mp4"
+          playsInline
+          disablePictureInPicture
+          disableRemotePlayback
+        >
           {trackUrl && (
             <track
               kind="captions"

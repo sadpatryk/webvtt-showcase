@@ -7,11 +7,20 @@ import { SettingsMenu } from './shared/settings-menu';
 import type { ThumbnailSlot } from './shared/time-slider';
 import { VideoControlsContent } from './shared/video-controls';
 
-export function VideoControls({ renderThumbnail }: ThumbnailSlot = {}) {
+export function VideoControls({
+  renderThumbnail,
+  disablePictureInPicture = false,
+  disableRemotePlayback = false,
+}: ThumbnailSlot & {
+  disablePictureInPicture?: boolean;
+  disableRemotePlayback?: boolean;
+} = {}) {
   return (
     <Controls.Root>
       <VideoControlsContent
         center
+        disablePictureInPicture={disablePictureInPicture}
+        disableRemotePlayback={disableRemotePlayback}
         menu={<SettingsMenu />}
         renderThumbnail={renderThumbnail}
         seekBackward={

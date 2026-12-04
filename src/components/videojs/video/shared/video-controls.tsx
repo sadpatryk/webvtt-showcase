@@ -7,11 +7,19 @@ import { ScreenControls } from './screen-controls';
 export function VideoControlsContent({
   center = false,
   live = false,
+  disablePictureInPicture = false,
+  disableRemotePlayback = false,
   menu,
   renderThumbnail,
   seekBackward,
   seekForward,
-}: ControlsSlots & { center?: boolean; live?: boolean; menu?: ReactNode } = {}) {
+}: ControlsSlots & {
+  center?: boolean;
+  live?: boolean;
+  disablePictureInPicture?: boolean;
+  disableRemotePlayback?: boolean;
+  menu?: ReactNode;
+} = {}) {
   return (
     <ControlsContent
       captions={!live && <CaptionsToggle />}
@@ -21,7 +29,12 @@ export function VideoControlsContent({
       renderThumbnail={renderThumbnail}
       seekBackward={seekBackward}
       seekForward={seekForward}
-      top={<ScreenControls />}
+      top={
+        <ScreenControls
+          disablePictureInPicture={disablePictureInPicture}
+          disableRemotePlayback={disableRemotePlayback}
+        />
+      }
     />
   );
 }
